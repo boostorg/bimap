@@ -43,7 +43,7 @@ int main()
     typedef bimap<
 
         string,
-        multiset_of< optional<string> >
+        multiset_of< boost::optional<string> >
 
     > bm_type;
 
